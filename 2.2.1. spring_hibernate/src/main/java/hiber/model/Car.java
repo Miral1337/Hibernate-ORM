@@ -16,7 +16,6 @@ public class Car {
     @Column(name = "series")
     private int series;
 
-    // Конструкторы
     public Car() {}
 
     public Car(String model, int series) {
@@ -24,7 +23,6 @@ public class Car {
         this.series = series;
     }
 
-    // Геттеры и сеттеры
     public Long getId() {
         return id;
     }

@@ -15,7 +15,7 @@ public class MainApp {
                 new AnnotationConfigApplicationContext(AppConfig.class);
 
         UserService userService = context.getBean(UserService.class);
-        
+
         userService.clearDatabase();
 
         Car car1 = new Car("Toyota Camry", 2020);
